@@ -1,0 +1,21 @@
+{
+  "sources": [
+    {"name": "Variety", "category": "欧美娱乐", "url": "https://variety.com/feed/", "unverified": false},
+    {"name": "The Hollywood Reporter", "category": "欧美娱乐", "url": "https://www.hollywoodreporter.com/feed/", "unverified": false},
+    {"name": "People", "category": "欧美娱乐", "url": "https://people.com/feed/", "unverified": false},
+    {"name": "Page Six", "category": "黑料", "url": "https://pagesix.com/feed/", "unverified": true, "note": "八卦爆料，未经核实，仅供参考"},
+    {"name": "TMZ", "category": "黑料", "url": "https://www.tmz.com/rss.xml", "unverified": true, "note": "八卦爆料，未经核实，仅供参考"},
+    {"name": "BBC World", "category": "国际", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "unverified": false},
+    {"name": "Al Jazeera", "category": "国际", "url": "https://www.aljazeera.com/xml/rss/all.xml", "unverified": false},
+    {"name": "The Guardian World", "category": "国际", "url": "https://www.theguardian.com/world/rss", "unverified": false},
+    {"name": "TechCrunch", "category": "科技", "url": "https://techcrunch.com/feed/", "unverified": false},
+    {"name": "The Verge", "category": "科技", "url": "https://www.theverge.com/rss/index.xml", "unverified": false},
+    {"name": "Ars Technica", "category": "科技", "url": "https://feeds.arstechnica.com/arstechnica/index", "unverified": false},
+    {"name": "The Japan Times", "category": "亚洲", "url": "https://www.japantimes.co.jp/feed/", "unverified": false},
+    {"name": "South China Morning Post", "category": "亚洲", "url": "https://www.scmp.com/rss/91/feed", "unverified": false},
+    {"name": "Channel NewsAsia", "category": "亚洲", "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml", "unverified": false},
+    {"name": "Vogue", "category": "时尚", "url": "https://www.vogue.com/feed/rss", "unverified": false},
+    {"name": "Elle", "category": "时尚", "url": "https://www.elle.com/rss/all.xml/", "unverified": false},
+    {"name": "WWD", "category": "时尚", "url": "https://wwd.com/feed/", "unverified": false}
+  ]
+}
